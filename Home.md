@@ -15,15 +15,17 @@ Target variable is Bad
 
 Properties
 ![image](https://user-images.githubusercontent.com/50104405/161160322-359fdb37-6887-4ded-9af9-3e2782c28b21.png)
+
 Note:
 Cumulative = 0.97
 Maximum Number = 7
 
-Take away:
+**Take away:**
 * The Principal Components Coefficient plot displays the input variable coefficients for each of the principal components
 ![image](https://user-images.githubusercontent.com/50104405/161161127-9a211b2b-1f4f-4d7a-940a-91d09f0243fc.png)
 
 * Plots:
+
 Eigenvalue plot
 ![image](https://user-images.githubusercontent.com/50104405/161161156-f87bbf99-9596-4e90-8aee-da1ed4cf4fa2.png)
 
