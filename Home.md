@@ -13,6 +13,7 @@ Target variable is Bad
 
 **Principal Component**
 
+
 Properties
 ![image](https://user-images.githubusercontent.com/50104405/161160322-359fdb37-6887-4ded-9af9-3e2782c28b21.png)
 
